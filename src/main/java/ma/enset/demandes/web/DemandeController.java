@@ -5,6 +5,7 @@ import jakarta.validation.Valid;
 import ma.enset.demandes.dto.DemandeDtos.*;
 import ma.enset.demandes.model.Demande;
 import ma.enset.demandes.repo.DemandeRepository;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.*;
@@ -22,13 +23,11 @@ public class DemandeController {
         this.demandes = demandes; this.em = em;
     }
 
-    // Liste des demandes de l'utilisateur connecte
     @GetMapping
     public List<Demande> mesDemandes(Authentication auth) {
         return demandes.findByOwner(auth.getName());
     }
 
-    // Creation d'une demande
     @PostMapping
     public Demande creer(@Valid @RequestBody CreateRequest req, Authentication auth) {
         Demande d = new Demande();
@@ -38,25 +37,26 @@ public class DemandeController {
         return demandes.save(d);
     }
 
-    // VULNERABILITE (Broken Access Control - IDOR / BOLA) :
-    // la demande est renvoyee a partir de son id SANS verifier le proprietaire.
-    // Version securisee : verifier que auth.getName().equals(d.getOwner()), sinon 403.
+    // CORRECTION V1 (IDOR) : on verifie que l'utilisateur connecte est le proprietaire.
     @GetMapping("/{id}")
     public ResponseEntity<Demande> consulter(@PathVariable Long id, Authentication auth) {
         Demande d = demandes.findById(id).orElse(null);
         if (d == null) return ResponseEntity.notFound().build();
+        if (!d.getOwner().equals(auth.getName())) {
+            return ResponseEntity.status(HttpStatus.FORBIDDEN).build();
+        }
         return ResponseEntity.ok(d);
     }
 
-    // VULNERABILITE (Injection SQL) :
-    // la valeur 'objet' est concatenee directement dans une requete SQL native.
-    // Exemple d'exploitation : ' OR '1'='1
-    // Version securisee : requete parametree (JPA / parametre nomme).
+    // CORRECTION V3 (Injection SQL) : requete parametree, la valeur n'est plus concatenee.
     @GetMapping("/search")
     @SuppressWarnings("unchecked")
     public List<Object[]> rechercher(@RequestParam String objet, Authentication auth) {
-        String sql = "SELECT id, objet, statut, owner FROM demandes WHERE owner = '"
-                + auth.getName() + "' AND objet LIKE '%" + objet + "%'";
-        return em.createNativeQuery(sql).getResultList();
+        String sql = "SELECT id, objet, statut, owner FROM demandes "
+                + "WHERE owner = :owner AND objet LIKE :motif";
+        return em.createNativeQuery(sql)
+                .setParameter("owner", auth.getName())
+                .setParameter("motif", "%" + objet + "%")
+                .getResultList();
     }
 }

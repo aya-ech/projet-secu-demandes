@@ -7,12 +7,15 @@ import ma.enset.demandes.model.User;
 import ma.enset.demandes.repo.DemandeRepository;
 import ma.enset.demandes.repo.UserRepository;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+// CORRECTION V2 : controle d'acces au niveau des methodes (defense en profondeur).
 @RestController
 @RequestMapping("/api/admin")
+@PreAuthorize("hasRole('ADMIN')")
 public class AdminController {
 
     private final UserRepository users;
@@ -22,9 +25,6 @@ public class AdminController {
         this.users = users; this.demandes = demandes;
     }
 
-    // VULNERABILITE (Broken Access Control - escalade verticale) :
-    // aucune verification du role ADMIN ici ni dans SecurityConfig (version vulnerable).
-    // Version securisee : @PreAuthorize("hasRole('ADMIN')").
     @GetMapping("/users")
     public List<User> tousLesUtilisateurs() {
         return users.findAll();

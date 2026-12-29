@@ -4,7 +4,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
-import org.springframework.security.crypto.password.NoOpPasswordEncoder;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
@@ -18,12 +18,10 @@ public class SecurityConfig {
         this.jwtFilter = jwtFilter;
     }
 
-    // VULNERABILITE (Authentication Failures) : mots de passe stockes/compares en clair.
-    // Version securisee : BCryptPasswordEncoder.
+    // CORRECTION V8 : hachage des mots de passe avec BCrypt.
     @Bean
-    @SuppressWarnings("deprecation")
     public PasswordEncoder passwordEncoder() {
-        return NoOpPasswordEncoder.getInstance();
+        return new BCryptPasswordEncoder();
     }
 
     @Bean
@@ -34,12 +32,13 @@ public class SecurityConfig {
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers("/api/auth/**").permitAll()
                 .requestMatchers("/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll()
-                .requestMatchers("/actuator/**").permitAll()
-                // VULNERABILITE (Broken Access Control - escalade verticale) :
-                // les routes /api/admin/** ne sont PAS restreintes au role ADMIN.
-                .requestMatchers("/api/admin/**").authenticated()
+                // CORRECTION V5 : seul /actuator/health est accessible
+                .requestMatchers("/actuator/health").permitAll()
+                // CORRECTION V2 : les routes d'administration exigent le role ADMIN
+                .requestMatchers("/api/admin/**").hasRole("ADMIN")
                 .anyRequest().authenticated()
             )
+            // CORRECTION V7 : Spring Security ajoute les en-tetes de securite par defaut
             .addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class);
         return http.build();
     }
