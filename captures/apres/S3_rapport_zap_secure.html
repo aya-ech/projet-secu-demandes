@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapport ZAP - secure</title>
+<link
+	href="S3_rapport_zap_secure/normalize/normalize.css" rel="stylesheet">
+<link
+	href="S3_rapport_zap_secure/themes/original/main.css" rel="stylesheet">
+<link
+	href="S3_rapport_zap_secure/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>Rapport ZAP - secure</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="S3_rapport_zap_secure/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on mer. 30 déc. 2026, at 17:52:23</span>
+		</p>
+		<p>ZAP Version: 2.17.1</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+							<li><a
+								href="#insights">Insights</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							 
+							
+							
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Moyen</span>, <span>Confidence</span>=<span
+									class="confidence-level">Moyen</span> <span>(1)</span></a></li>
+							
+							
+							  
+							 
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-0-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Pour information</span>, <span>Confidence</span>=<span
+									class="confidence-level">Haut</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Pour information</span>, <span>Confidence</span>=<span
+									class="confidence-level">Moyen</span> <span>(1)</span></a></li>
+							
+							
+							  
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">http://localhost:8081</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">Haut</span>, <span class="risk-level">Moyen</span>, <span class="risk-level">Faible</span>, <span class="risk-level">Pour information</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">User Confirmed</span>, <span class="confidence-level">Haut</span>, <span class="confidence-level">Moyen</span>, <span class="confidence-level">Faible</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">User Confirmed</span>, <span class="confidence-level">Haut</span>, <span class="confidence-level">Moyen</span>, <span class="confidence-level">Faible</span>, <span class="confidence-level">Faux positif</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">User Confirmed</th>
+							<th scope="col">Haut</th>
+							<th scope="col">Moyen</th>
+							<th scope="col">Faible</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">Haut</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0,0 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Moyen</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span class="additional-info-percentages">(33,3 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Faible</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0,0 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Pour information</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>2</span><br> <span class="additional-info-percentages">(66,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(66,7 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>Haut</span><br>  <span
+									class="additional-info-percentages">(= Haut)</span>  
+							</th>
+							<th scope="col">
+								<span>Moyen</span><br>   <span
+									class="additional-info-percentages">(&gt;= Moyen)</span> 
+							</th>
+							<th scope="col">
+								<span>Faible</span><br>   <span
+									class="additional-info-percentages">(&gt;= Faible)</span> 
+							</th>
+							<th scope="col">
+								<span>Pour information</span><br>   <span
+									class="additional-info-percentages">(&gt;= Pour information)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="1">Site</th>
+							<th scope="row">http://localhost:8081</th>
+							
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(3)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">Débordement de tampon</a></th>
+							<td class="risk-level">Moyen</td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(100,0 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Authentication Request Identified</a></th>
+							<td class="risk-level">Pour information</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">Session Management Response Identified</a></th>
+							<td class="risk-level">Pour information</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>3</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+			
+			<section
+				id="insights">
+				<h3 class="left-header">Insights</h3>
+				
+				<table class="insights-table">
+						<caption>
+						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
+					</caption>
+					<thead>
+					<tr>
+						<th scope="col">Level</th>
+						<th scope="col">Raison</th>
+						<th scope="col">Site</th>
+						<th scope="col">Description</th>
+						<th scope="col">Statistic</th>
+					</tr>
+					</thead>
+					<tbody>
+					
+						<tr>
+						<td class="risk-2">
+							<div>Moyen</div>
+						</td>
+						<td>
+							<div>Exceeded Low</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>Percentage of memory used</div>
+						</td>
+						<td align="center">
+							<div>80   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-2">
+							<div>Moyen</div>
+						</td>
+						<td>
+							<div>Exceeded High</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 4xx</div>
+						</td>
+						<td align="center">
+							<div>63 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-1">
+							<div>Faible</div>
+						</td>
+						<td>
+							<div>Avertissement</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>ZAP errors logged - see the zap.log file for details</div>
+						</td>
+						<td align="center">
+							<div>1   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Pour information</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>36 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Pour information</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type application/json</div>
+						</td>
+						<td align="center">
+							<div>80 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Pour information</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/plain</div>
+						</td>
+						<td align="center">
+							<div>10 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Pour information</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method GET</div>
+						</td>
+						<td align="center">
+							<div>60 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Pour information</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method PATCH</div>
+						</td>
+						<td align="center">
+							<div>10 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Pour information</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method POST</div>
+						</td>
+						<td align="center">
+							<div>30 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Pour information</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>10   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Exceeded Low</div>
+						</td>
+						<td>
+							<div>http://localhost:8081</div>
+						</td>
+						<td>
+							<div>Percentage of slow responses</div>
+						</td>
+						<td align="center">
+							<div>21 %</div>
+						</td>
+						</tr>
+					
+					</tbody>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				 
+				
+				
+				
+				
+				<li id="alerts--risk-2-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Moyen</span>, <span>Confidence</span>=<span
+							class="confidence-level">Moyen</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://localhost:8081</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">Débordement de tampon</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://localhost:8081/api/demandes</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A05_2025-Injection/">OWASP_2025_A05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A03_2021-Injection/">OWASP_2021_A03</a></span> 
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#compliance">PCI_DSS</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_API = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A1_2017-Injection.html">OWASP_2017_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/API-Security/editions/2023/en/0xaa-unsafe-consumption-of-apis/">API_2023_API10</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A10_2025-Mishandling_of_Exceptional_Conditions/">OWASP_2025_A10</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/120.html">CWE-120</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Les erreurs de débordement de tampon sont caractérisées par la surécriture des espaces de mémoire du processus en arrière-plan, qui ne devraient jamais être modifiés, intentionnellement ou non. Écraser les valeurs de l&#39;IP (Instruction Pointer), BP (pointeur de Base) et autres registres provoque des exceptions, des erreurs de segmentation et des erreurs dans d&#39;autres processus. Ces erreurs terminent généralement l&#39;exécution de l&#39;application d&#39;une manière inattendue. </p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>Débordement de tampon potentiel. Le script a fermé la connexion et lancé une erreur interne du serveur 500</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (503 bytes)</summary>
+				
+				<pre><code>POST http://localhost:8081/api/demandes HTTP/1.1
+host: localhost:8081
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+accept: */*
+content-type: application/json
+content-length: 2242
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhbGljZSIsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzk4NjUyNTY5LCJleHAiOjE3OTg2NTM0Njl9.kimcqz7zWLUEm4HmTywygZA34LJcfIkBJBPhM-EdPctWLFJXzXnR_sCJGg7tsk3x
+
+</code></pre>
+				
+				
+			</details> <details class="request-body">
+				<summary>Request body (2242 bytes)</summary>
+				
+				<pre><code>{&quot;objet&quot;:&quot;ZMveGPaSiZuRyFfyLWfHoMiSjxULQgZhudZfKyZSFFVgoIdTOcBHtiyvMsAwupxeskeBKEbXhPDQmOtPrKPkFKkOWCxunxtqIHqMNfmjZdqOCXdseoAomMgWOhnsUYDcLinZkUMlfXXXgvhZKgoZcggIvfCCKebyFbhbDbkcWlOrCmtIGRhInaUAihsnZwYcVWMOdgmdZZtimPJgPfJbqKtCZSPfYaYxythTnjeAdVcEKZHeiSCuJloiZSsYDUEIVjWWVXrdRQObKhApOplANdvjWoCSmDfnYTCSAcUmqESDAWBBKHDExafXDiCsLAagDRTxwXCMaiDeAggHGjUNFQZsSDEKURjmKiKksCkOcsXrQyMUBReFvSclKwgqgwlxYmcHLpLEjmHuwpCrlBbtxYqYkXUGCXDGfWAdKqrxyRFgOhabNtZGwTvdVIGJTjNTGGipdGbBJNOdIHklAsoLPlpdGVlhqxUMESjgwcnWbShQldHALgChNPshkEPZbyNUngIBAVymIYhbmnYJyScNUZXvGflMtqycOsHUHTbasBXnUiODrPcGBNLOydbJjkHmAbUbFJslRxHSfwpPNfUqVsjTpZCEnIjSbKwjDHroQhMNIeSoAXbNSsJObTxIicFhiBJncOSXfIkGVFlncbqdytAkmpShkrAHCjIlipeIYANBkVneaMwBfhWOPurxFkBIcXGhnUjwUmvUiEDXRlUkKkWFyXhnGCqONBlDxErvIqTUmCPgNWbgIRkVRUaopgKFdOVxbfNfOyvRBUDVTlaSXnWnSEZYqLqUPeiYQqilOsSAcZSRlQgaXOUxQHCessfVlPrmDPOcCKsyEoSaWeqiAGcZXLAjSXdDCRREGUavvFJMfpkHWknGLOhkbYCoBWMskwyjOwaGrpsajMWSmsNkEisetmeGvYZtQyrBnucOEJlZIFKwgBTTaeYLrZgqeJIjuqIwcwLeSDHNXEunRYQygLdPoEjPjHJwrpTEDTURoKvVxeGKombENuxsDtrHrpItmIsBBDbPfQXSFutRAEYJEcQJQyuiyAnZbKmgyZgfnDJhsBCQgFviRLNKvjbwaDrBsbeMSsBFCeycFfQSlSAxQskKfQNbSdYUAKAeQbKjSWfYfQFxDjhTkustrSQDgPBCupgWeRWSRpOJACtnPcMFlImLImvQslwyQAhIJXYNVqdUkLkoGSIbBtRVmvFXTYcJYLgBfxPRylCoPHRaHpPhEVRxjceKtRfUsRKZQhVRXtTnwYkVJNigZBUQKAnUBgDZJYFYNEUtxGoyxgYYeaiomuTXRlhGnilypoGrAfUgsJUYooVJbByABtaOturXwOrZhyhdjNGTSmicxsEFqByJFIFJrgkigNExjuifhkAVEOZDifbPLfmiXGXHpvQTaBAagSNeMyPgYxBTclnXHGJDEKVUXCwlmYLWOtRlSsFDaebIIImoUhxVjIWXoKrOIXKhKkWGQIuAVHEBhcBYBUTIhBOAiDtOgwjHFEAtNqpZFANcySudkZEvbYAuwNCrqWAvYAbLendIbdfJtumFdxyChoAAsgXxVrGHmLWqQyEKNFeVuESrsFcYJDqOKakwcrltcMiGmeWuCFndIKvxSceInhRCaIdQTSDiwKROVTsfdCDFhdfgeLexofTLsZSuPJJFhxqIekZWUbJWgoYEYQZXDFIYPkyrAnuitKSoFtPlwcTHTtOWMaTnuwVkCuQKqIHhKMMMsKfjRVDmlewTDUvyukjpcxHuJcNNYZIGkaKJUERxBMMwcpMMtvludinApwJMnUXCkcJEEFhnQFyGZoVqVAVtXdnxFxlpIoaJXUNxNGMZwqhkRMAmTWkyEgTKIMbLjXFXBXsNkqgwfUsobcQZwQVrIMOiaicjLoVpecuDjSFXRVPsAJPKeJxunTsZaIZwfSkWgTpvkAAEVaXocOJDqnpDLvpgSttwdpqFKHenVrjSsFxSfCVgtmIdndiUtsJBFWbVErVUDgmiajWCGXZMSSvpSIZYjnAUkftAYAHeRQiZCKfYTUjSDBfYZtIpnIKbqNBJYDPbVXHJhkyJksqfAaRoYOqUHKKXipTOLTveyUgpMBRjuKry&quot;,&quot;description&quot;:&quot;Zaproxy alias impedit expedita quisquam pariatur exercitationem. Nemo rerum eveniet dolores rem quia dignissimos.&quot;}</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (384 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 500
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Date: Wed, 30 Dec 2026 17:49:05 GMT
+Connection: close
+content-length: 113
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (113 bytes)</summary>
+				
+				<pre><code>{&quot;timestamp&quot;:&quot;2026-12-30T17:49:05.561+00:00&quot;,&quot;status&quot;:500,&quot;error&quot;:&quot;Internal Server Error&quot;,&quot;path&quot;:&quot;/api/demandes&quot;}</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>objet</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Attack</th>
+		<td><pre><code>ZMveGPaSiZuRyFfyLWfHoMiSjxULQgZhudZfKyZSFFVgoIdTOcBHtiyvMsAwupxeskeBKEbXhPDQmOtPrKPkFKkOWCxunxtqIHqMNfmjZdqOCXdseoAomMgWOhnsUYDcLinZkUMlfXXXgvhZKgoZcggIvfCCKebyFbhbDbkcWlOrCmtIGRhInaUAihsnZwYcVWMOdgmdZZtimPJgPfJbqKtCZSPfYaYxythTnjeAdVcEKZHeiSCuJloiZSsYDUEIVjWWVXrdRQObKhApOplANdvjWoCSmDfnYTCSAcUmqESDAWBBKHDExafXDiCsLAagDRTxwXCMaiDeAggHGjUNFQZsSDEKURjmKiKksCkOcsXrQyMUBReFvSclKwgqgwlxYmcHLpLEjmHuwpCrlBbtxYqYkXUGCXDGfWAdKqrxyRFgOhabNtZGwTvdVIGJTjNTGGipdGbBJNOdIHklAsoLPlpdGVlhqxUMESjgwcnWbShQldHALgChNPshkEPZbyNUngIBAVymIYhbmnYJyScNUZXvGflMtqycOsHUHTbasBXnUiODrPcGBNLOydbJjkHmAbUbFJslRxHSfwpPNfUqVsjTpZCEnIjSbKwjDHroQhMNIeSoAXbNSsJObTxIicFhiBJncOSXfIkGVFlncbqdytAkmpShkrAHCjIlipeIYANBkVneaMwBfhWOPurxFkBIcXGhnUjwUmvUiEDXRlUkKkWFyXhnGCqONBlDxErvIqTUmCPgNWbgIRkVRUaopgKFdOVxbfNfOyvRBUDVTlaSXnWnSEZYqLqUPeiYQqilOsSAcZSRlQgaXOUxQHCessfVlPrmDPOcCKsyEoSaWeqiAGcZXLAjSXdDCRREGUavvFJMfpkHWknGLOhkbYCoBWMskwyjOwaGrpsajMWSmsNkEisetmeGvYZtQyrBnucOEJlZIFKwgBTTaeYLrZgqeJIjuqIwcwLeSDHNXEunRYQygLdPoEjPjHJwrpTEDTURoKvVxeGKombENuxsDtrHrpItmIsBBDbPfQXSFutRAEYJEcQJQyuiyAnZbKmgyZgfnDJhsBCQgFviRLNKvjbwaDrBsbeMSsBFCeycFfQSlSAxQskKfQNbSdYUAKAeQbKjSWfYfQFxDjhTkustrSQDgPBCupgWeRWSRpOJACtnPcMFlImLImvQslwyQAhIJXYNVqdUkLkoGSIbBtRVmvFXTYcJYLgBfxPRylCoPHRaHpPhEVRxjceKtRfUsRKZQhVRXtTnwYkVJNigZBUQKAnUBgDZJYFYNEUtxGoyxgYYeaiomuTXRlhGnilypoGrAfUgsJUYooVJbByABtaOturXwOrZhyhdjNGTSmicxsEFqByJFIFJrgkigNExjuifhkAVEOZDifbPLfmiXGXHpvQTaBAagSNeMyPgYxBTclnXHGJDEKVUXCwlmYLWOtRlSsFDaebIIImoUhxVjIWXoKrOIXKhKkWGQIuAVHEBhcBYBUTIhBOAiDtOgwjHFEAtNqpZFANcySudkZEvbYAuwNCrqWAvYAbLendIbdfJtumFdxyChoAAsgXxVrGHmLWqQyEKNFeVuESrsFcYJDqOKakwcrltcMiGmeWuCFndIKvxSceInhRCaIdQTSDiwKROVTsfdCDFhdfgeLexofTLsZSuPJJFhxqIekZWUbJWgoYEYQZXDFIYPkyrAnuitKSoFtPlwcTHTtOWMaTnuwVkCuQKqIHhKMMMsKfjRVDmlewTDUvyukjpcxHuJcNNYZIGkaKJUERxBMMwcpMMtvludinApwJMnUXCkcJEEFhnQFyGZoVqVAVtXdnxFxlpIoaJXUNxNGMZwqhkRMAmTWkyEgTKIMbLjXFXBXsNkqgwfUsobcQZwQVrIMOiaicjLoVpecuDjSFXRVPsAJPKeJxunTsZaIZwfSkWgTpvkAAEVaXocOJDqnpDLvpgSttwdpqFKHenVrjSsFxSfCVgtmIdndiUtsJBFWbVErVUDgmiajWCGXZMSSvpSIZYjnAUkftAYAHeRQiZCKfYTUjSDBfYZtIpnIKbqNBJYDPbVXHJhkyJksqfAaRoYOqUHKKXipTOLTveyUgpMBRjuKry</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Connection: close</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Réécrire le programme d&#39;arrière-plan en utilisant une vérification de la longueur de retour correcte.  Cela nécessitera une recompilation de l&#39;exécutable d&#39;arrière-plan.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				 
+				
+				
+				<li id="alerts--risk-0-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Pour information</span>, <span>Confidence</span>=<span
+							class="confidence-level">Haut</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://localhost:8081</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Authentication Request Identified</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://localhost:8081/api/auth/login</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The given request has been identified as an authentication request. The &#39;Other Info&#39; field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to &quot;Auto-Detect&quot; then this rule will change the authentication to match the request identified.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>userParam=username</p>
+
+<p>userValue=John Doe</p>
+
+<p>passwordParam=password</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (503 bytes)</summary>
+				
+				<pre><code>POST http://localhost:8081/api/auth/login HTTP/1.1
+host: localhost:8081
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+accept: */*
+content-type: application/json
+content-length: 40
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhbGljZSIsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzk4NjUyNTY5LCJleHAiOjE3OTg2NTM0Njl9.kimcqz7zWLUEm4HmTywygZA34LJcfIkBJBPhM-EdPctWLFJXzXnR_sCJGg7tsk3x
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (40 bytes)</summary>
+				
+				<pre><code>{&quot;username&quot;:&quot;John Doe&quot;,&quot;password&quot;:&quot;ZAP&quot;}</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (365 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Date: Wed, 30 Dec 2026 17:47:18 GMT
+content-length: 200
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (200 bytes)</summary>
+				
+				<pre><code>{&quot;token&quot;:&quot;eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJKb2huIERvZSIsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzk4NjUyODM4LCJleHAiOjE3OTg2NTM3Mzh9.q48oJgGNNmbfZn1bdguy0YzQbYoBSSWh5Eg_IZzNZa8ra17w3rzj-OZRrnEeW8j3&quot;,&quot;role&quot;:&quot;USER&quot;}</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>username</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>password</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Pour information</span>, <span>Confidence</span>=<span
+							class="confidence-level">Moyen</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://localhost:8081</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">Session Management Response Identified</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://localhost:8081/api/auth/login</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The given response has been identified as containing a session management token. The &#39;Other Info&#39; field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to &quot;Auto-Detect&quot; then this rule will change the session management to use the tokens identified.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>json:token</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (503 bytes)</summary>
+				
+				<pre><code>POST http://localhost:8081/api/auth/login HTTP/1.1
+host: localhost:8081
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+accept: */*
+content-type: application/json
+content-length: 40
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhbGljZSIsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzk4NjUyNTY5LCJleHAiOjE3OTg2NTM0Njl9.kimcqz7zWLUEm4HmTywygZA34LJcfIkBJBPhM-EdPctWLFJXzXnR_sCJGg7tsk3x
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (40 bytes)</summary>
+				
+				<pre><code>{&quot;username&quot;:&quot;John Doe&quot;,&quot;password&quot;:&quot;ZAP&quot;}</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (365 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Date: Wed, 30 Dec 2026 17:47:18 GMT
+content-length: 200
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (200 bytes)</summary>
+				
+				<pre><code>{&quot;token&quot;:&quot;eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJKb2huIERvZSIsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzk4NjUyODM4LCJleHAiOjE3OTg2NTM3Mzh9.q48oJgGNNmbfZn1bdguy0YzQbYoBSSWh5Eg_IZzNZa8ra17w3rzj-OZRrnEeW8j3&quot;,&quot;role&quot;:&quot;USER&quot;}</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>token</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>token</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>Débordement de tampon</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by an active scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/30001/">Débordement de tampon</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/120.html">120</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>7</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://owasp.org/www-community/attacks/Buffer_overflow_attack">https://owasp.org/www-community/attacks/Buffer_overflow_attack</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Authentication Request Identified</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10111/">Authentication Request Identified</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>Session Management Response Identified</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10112/">Session Management Response Identified</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+
