@@ -1,0 +1,21 @@
+# Regles Semgrep du projet - analyse statique (SAST)
+# Lancement : semgrep --config semgrep-rules.yml src/
+rules:
+  - id: injection-sql-concatenation
+    languages: [java]
+    severity: ERROR
+    message: "Valeur concatenee dans une chaine SQL (quote ouverte puis variable) : injection SQL. Utiliser une requete parametree."
+    pattern: |
+      "=~/'$/" + $X
+
+  - id: secret-jwt-code-en-dur
+    languages: [java]
+    severity: WARNING
+    message: "Secret / cle codee en dur dans le code source. Externaliser via une variable d'environnement."
+    pattern-regex: 'secret[0-9A-Za-z]*secret[0-9A-Za-z]{4,}'
+
+  - id: encodeur-mot-de-passe-non-securise
+    languages: [java]
+    severity: ERROR
+    message: "NoOpPasswordEncoder : mots de passe stockes/compares en clair. Utiliser BCryptPasswordEncoder."
+    pattern: NoOpPasswordEncoder.getInstance()
